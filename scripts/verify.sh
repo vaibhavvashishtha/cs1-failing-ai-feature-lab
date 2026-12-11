@@ -39,11 +39,11 @@ echo "Live services (main): the incidents are real"
 git switch -q main
 (npm run -s up >/tmp/v-up.log 2>&1 &); wait_port 4400 || bad "gateway did not start"; wait_port 4201 || bad "plan agent did not start"
 has "ask: grounded answer" "COMPLETED Prepaid 299 gives 1.5 GB a day" "$(npm run -s ask 2>&1)"
+has "main: npm run approve-twice replays INC-2" "SMS sent 2×" "$(npm run -s approve-twice 2>&1)"
 r=$(curl -s -XPOST localhost:4400/ask -H 'content-type: application/json' -d '{"question":"How much data on the 599 plan?"}')
 tid=$(node -pe 'JSON.parse(process.argv[1]).taskId' "$r")
-for i in 1 2; do curl -s -XPOST localhost:4400/approvals -H 'content-type: application/json' -d "{\"taskId\":\"$tid\",\"decision\":\"APPROVE\",\"supervisor\":\"kiran\",\"eventId\":\"evt-$tid\"}" >/dev/null; done; sleep 2
-has "main: one approval sent two SMS (INC-2)" '"sms":2' "$(curl -s localhost:4400/tasks/$tid)"
-has "main: npm run approve-twice replays INC-2" "SMS sent 2×" "$(npm run -s approve-twice 2>&1)"
+for i in 1 2; do curl -s -XPOST localhost:4400/approvals -H 'content-type: application/json' -d "{\"taskId\":\"$tid\",\"decision\":\"APPROVE\",\"supervisor\":\"kiran\",\"eventId\":\"evt2-$tid\"}" >/dev/null; done; sleep 2
+has "main: INPUT_REQUIRED was cached, so a second approval hits the same task again (INC-3 hint)" '"sms":4' "$(curl -s localhost:4400/tasks/$tid)"
 stop_all
 
 for n in 1 2 3 4 5; do
