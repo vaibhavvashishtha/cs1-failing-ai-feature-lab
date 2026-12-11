@@ -1,9 +1,14 @@
-# LAB 5 · the GitHub Actions workflow. Today: one job, tests only. The Friday prompt change sailed through it.
-# Contract: labs/lab5-cicd.md (the hidden tests read this file). When it is right, copy it to .github/workflows/ci.yml.
+# LAB 5 · the GitHub Actions workflow. Reference solution: test → eval gate → deploy (main only, with approval).
 name: ci
 on:
   push:
+    branches: [main]
   pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -12,5 +17,27 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: npm
       - run: npm ci
+      - run: npm run typecheck
       - run: npm test
+  eval:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Scripted model: no key needed, so pull requests from forks get the gate too.
+      - run: npm run eval
+  deploy:
+    needs: eval
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Deploy the canary here, then npm run ci -- --canary decides promote or rollback"
