@@ -14,7 +14,6 @@
     "down": "bash scripts/down.sh",
     "ui": "node scripts/serve-mfe.mjs",
     "ask": "node scripts/ask.mjs",
-    "incident": "tsx scripts/incident.ts",
     "lab": "bash scripts/lab.sh",
     "grade": "bash scripts/grade.sh",
     "step": "bash scripts/step.sh",
@@ -26,7 +25,8 @@
     "typecheck": "tsc --noEmit",
     "verify": "bash scripts/verify.sh",
     "infra:up": "docker compose -f infra/docker-compose.yml up -d",
-    "infra:down": "docker compose -f infra/docker-compose.yml down"
+    "infra:down": "docker compose -f infra/docker-compose.yml down",
+    "approve-twice": "node scripts/approve-twice.mjs"
   },
   "dependencies": {
     "fastify": "^5.12.9",

@@ -8,8 +8,8 @@ approval: the worker had already acked the message, so the approval was simply g
 
 ```
 npm run lab -- 2               # red: two SMS for one approval; the approval lost on the SMS blip
-npm run up                     # T1; then open the UI (npm run ui, T0): ask "How much data on the 599 plan?", Approve
-                               # the approvals pane fires the POST twice, like a retrying network: watch "SMS sent 2×"
+npm run up                     # T1
+npm run approve-twice          # T2: one approval posted twice, like a retrying network → "SMS sent 2×"
 ```
 
 ## Think first, without AI (5 min)
@@ -37,7 +37,8 @@ The broker is at-least-once: anything not acked comes back (after `nack`, or aft
 
 ```
 npm run lab -- 2
-SMS_DOWN=1 npm run up          # approvals retry 3 times then land in approvals.dlq: curl localhost:4400/stats
+npm run up ; npm run approve-twice              # SMS sent 1×
+SMS_DOWN=1 npm run up ; npm run approve-twice   # SMS gateway down: 3 attempts each, then deadLetters 2, SMS sent 0×
 npm run grade -- 2             # hidden tests, once released (9)
 ```
 

@@ -43,6 +43,7 @@ r=$(curl -s -XPOST localhost:4400/ask -H 'content-type: application/json' -d '{"
 tid=$(node -pe 'JSON.parse(process.argv[1]).taskId' "$r")
 for i in 1 2; do curl -s -XPOST localhost:4400/approvals -H 'content-type: application/json' -d "{\"taskId\":\"$tid\",\"decision\":\"APPROVE\",\"supervisor\":\"kiran\",\"eventId\":\"evt-$tid\"}" >/dev/null; done; sleep 2
 has "main: one approval sent two SMS (INC-2)" '"sms":2' "$(curl -s localhost:4400/tasks/$tid)"
+has "main: npm run approve-twice replays INC-2" "SMS sent 2×" "$(npm run -s approve-twice 2>&1)"
 stop_all
 
 for n in 1 2 3 4 5; do
@@ -74,6 +75,7 @@ r=$(curl -s -XPOST localhost:4400/ask -H 'content-type: application/json' -d '{"
 tid=$(node -pe 'JSON.parse(process.argv[1]).taskId' "$r")
 for i in 1 2; do curl -s -XPOST localhost:4400/approvals -H 'content-type: application/json' -d "{\"taskId\":\"$tid\",\"decision\":\"APPROVE\",\"supervisor\":\"kiran\",\"eventId\":\"evt-$tid\"}" >/dev/null; done; sleep 2
 has "one approval, one SMS" '"sms":1' "$(curl -s localhost:4400/tasks/$tid)"
+has "npm run approve-twice: SMS sent once" "SMS sent 1×" "$(npm run -s approve-twice 2>&1)"
 (npm run -s ui >/tmp/v-ui.log 2>&1 &); wait_port 4300; wait_port 4302
 has "UI: shell serves the manifest" '"shellContract"' "$(curl -s localhost:4300/manifest.json)"
 has "UI: answer MFE served from its own origin" "function mount" "$(curl -s localhost:4301/src/index.ts)"

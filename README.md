@@ -37,6 +37,7 @@ Nothing else to install. Redis and the broker run in-memory by default. Optional
 | `npm run up` | Plan Answer Agent (:4201) + Answer Gateway (:4400) (+ worker as its own process with REDIS_URL). `CHAOS=slow\|flaky\|down`, `SMS_DOWN=1`, `PROMPT_VERSION=friday`, `MODEL=openrouter` |
 | `npm run ui` | Shell (:4300) + micro-frontends (:4301, :4302). Open http://localhost:4300 |
 | `npm run ask -- "question" [--times N] [--client id]` | Ask through the gateway |
+| `npm run approve-twice` | Replay INC-2: one approval posted twice |
 | `npm run lab -- N` | Lab N's visible tests (the incident) |
 | `npm run grade -- N` | Lab N's hidden tests, once the instructor releases them |
 | `npm run eval` / `npm run ci [-- --canary]` | Eval gate on the golden set / the whole pipeline locally |
