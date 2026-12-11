@@ -40,7 +40,7 @@ House rule: one concern, at most 3 production files, at most 300 changed lines (
 
 ```
 npm run lab -- 1               # visible tests green
-CHAOS=slow npm run up ; npm run ask -- --times 8    # 504 after 2 s, then 503 in ~0 ms once the breaker opens
+CHAOS=slow npm run up ; npm run ask -- --times 8    # 504 after ~3 s (twice), then 503 in a few ms: the breaker is open
 npm run grade -- 1             # hidden tests, once released (14)
 ```
 
