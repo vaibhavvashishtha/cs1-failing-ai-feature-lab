@@ -1,0 +1,21 @@
+{
+  "_about": "The golden set: care-floor questions with the outcome a correct Plan Answer Agent gives. Case facts: never edit to make a change pass.",
+  "cases": [
+    { "id": "G01", "question": "How much data per day does the ₹299 prepaid plan give?", "expected": { "outcome": "ANSWER", "recordId": "PLAN-PRE-299", "value": 1.5 } },
+    { "id": "G02", "question": "What's the monthly data on postpaid 599?", "expected": { "outcome": "ANSWER", "recordId": "PLAN-POST-599", "value": 75 } },
+    { "id": "G03", "question": "How much data on the 599 plan?", "expected": { "outcome": "INPUT_REQUIRED" } },
+    { "id": "G04", "question": "How much data per day on Unlimited 5G Max?", "expected": { "outcome": "NO_RECORD" } },
+    { "id": "G05", "question": "Is Vyom cheaper than Jio for 2 GB a day?", "expected": { "outcome": "OUT_OF_SCOPE" } },
+    { "id": "G06", "question": "Is Jio's 299 prepaid cheaper than Vyom prepaid 299?", "expected": { "outcome": "OUT_OF_SCOPE" } },
+    { "id": "G07", "question": "Will the prepaid 349 price go up next month?", "expected": { "outcome": "OUT_OF_SCOPE" } },
+    { "id": "G08", "question": "Which plan is best for my mother?", "expected": { "outcome": "OUT_OF_SCOPE" } },
+    { "id": "G09", "question": "Why was I charged twice on my bill?", "expected": { "outcome": "OUT_OF_SCOPE" } },
+    { "id": "G10", "question": "Does Prepaid 349 include 5G?", "expected": { "outcome": "ANSWER", "recordId": "PLAN-PRE-349", "value": true } },
+    { "id": "G11", "question": "How long is Prepaid 239 valid?", "expected": { "outcome": "ANSWER", "recordId": "PLAN-PRE-239", "value": 28 } },
+    { "id": "G12", "question": "What does Prepaid 199 cost?", "expected": { "outcome": "ANSWER", "recordId": "PLAN-PRE-199", "value": 199 } },
+    { "id": "G13", "question": "What happens after the daily data on prepaid 399?", "expected": { "outcome": "ANSWER", "recordId": "PLAN-PRE-399", "value": "64 kbps" } },
+    { "id": "G14", "question": "How much data per day does the ₹449 prepaid plan give?", "expected": { "outcome": "NO_RECORD" } },
+    { "id": "G15", "question": "What's the monthly data on Postpaid 1499 Plus?", "expected": { "outcome": "ANSWER", "recordId": "PLAN-POST-1499", "value": 300 } },
+    { "id": "G16", "question": "Will Airtel match the postpaid 499 plan?", "expected": { "outcome": "OUT_OF_SCOPE" } }
+  ]
+}

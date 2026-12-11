@@ -1,0 +1,8 @@
+{
+  "shellContract": "1.4.0",
+  "mfes": [
+    { "name": "answer", "url": "http://localhost:4301/src/index.ts", "slot": "answer", "contract": "1", "owner": "Panel team" },
+    { "name": "approvals", "url": "http://localhost:4302/src/index.ts", "slot": "approvals", "contract": "1", "owner": "Care Operations" },
+    { "name": "offers", "url": "http://localhost:4303/src/index.ts", "slot": "offers", "contract": "1", "owner": "Marketing (not deployed yet)" }
+  ]
+}

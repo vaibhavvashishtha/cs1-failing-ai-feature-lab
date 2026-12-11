@@ -1,0 +1,16 @@
+# LAB 5 · the GitHub Actions workflow. Today: one job, tests only. The Friday prompt change sailed through it.
+# Contract: labs/lab5-cicd.md (the hidden tests read this file). When it is right, copy it to .github/workflows/ci.yml.
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm test

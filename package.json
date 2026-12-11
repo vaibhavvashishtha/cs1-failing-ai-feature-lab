@@ -1,0 +1,43 @@
+{
+  "name": "cs1-failing-ai-feature-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Case Study 1: debug Vyom Telecom's failing AI answer panel with five engineering fixes: microservices resilience, a message broker, Redis, micro-frontends and CI/CD with an eval gate",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "doctor": "bash scripts/doctor.sh",
+    "pin-sonnet": "bash scripts/pin-sonnet.sh",
+    "up": "node scripts/up.mjs",
+    "down": "bash scripts/down.sh",
+    "ui": "node scripts/serve-mfe.mjs",
+    "ask": "node scripts/ask.mjs",
+    "incident": "tsx scripts/incident.ts",
+    "lab": "bash scripts/lab.sh",
+    "grade": "bash scripts/grade.sh",
+    "step": "bash scripts/step.sh",
+    "scope": "bash scripts/scope.sh",
+    "eval": "tsx ci/run-eval.ts",
+    "ci": "tsx ci/run-ci.ts",
+    "test": "vitest run tests/visible",
+    "test:redis": "vitest run tests/platform",
+    "typecheck": "tsc --noEmit",
+    "verify": "bash scripts/verify.sh",
+    "infra:up": "docker compose -f infra/docker-compose.yml up -d",
+    "infra:down": "docker compose -f infra/docker-compose.yml down"
+  },
+  "dependencies": {
+    "fastify": "^5.12.9",
+    "ioredis": "^5.4.1",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.25.12",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "vitest": "^3.2.4"
+  }
+}

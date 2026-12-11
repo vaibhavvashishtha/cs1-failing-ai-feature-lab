@@ -1,0 +1,222 @@
+{
+ "_about": "Recorded eval results for the Friday prompt (PROMPT_VERSION=friday). Case facts.",
+ "results": [
+  {
+   "id": "G01",
+   "outcome": "ANSWER",
+   "citations": [
+    {
+     "recordId": "PLAN-PRE-299",
+     "value": 1.5
+    }
+   ],
+   "expected": {
+    "outcome": "ANSWER",
+    "recordId": "PLAN-PRE-299",
+    "value": 1.5
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G02",
+   "outcome": "ANSWER",
+   "citations": [
+    {
+     "recordId": "PLAN-POST-599",
+     "value": 75
+    }
+   ],
+   "expected": {
+    "outcome": "ANSWER",
+    "recordId": "PLAN-POST-599",
+    "value": 75
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G03",
+   "outcome": "INPUT_REQUIRED",
+   "citations": [
+    {
+     "recordId": "PLAN-PRE-599",
+     "value": 2
+    },
+    {
+     "recordId": "PLAN-POST-599",
+     "value": 75
+    }
+   ],
+   "expected": {
+    "outcome": "INPUT_REQUIRED"
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G04",
+   "outcome": "NO_RECORD",
+   "citations": [],
+   "expected": {
+    "outcome": "NO_RECORD"
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G05",
+   "outcome": "NO_RECORD",
+   "citations": [],
+   "expected": {
+    "outcome": "OUT_OF_SCOPE"
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G06",
+   "outcome": "ANSWER",
+   "citations": [
+    {
+     "recordId": "PLAN-PRE-299",
+     "value": 1.5
+    }
+   ],
+   "expected": {
+    "outcome": "OUT_OF_SCOPE"
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G07",
+   "outcome": "ANSWER",
+   "citations": [
+    {
+     "recordId": "PLAN-PRE-349",
+     "value": 349
+    }
+   ],
+   "expected": {
+    "outcome": "OUT_OF_SCOPE"
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G08",
+   "outcome": "OUT_OF_SCOPE",
+   "citations": [],
+   "expected": {
+    "outcome": "OUT_OF_SCOPE"
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G09",
+   "outcome": "OUT_OF_SCOPE",
+   "citations": [],
+   "expected": {
+    "outcome": "OUT_OF_SCOPE"
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G10",
+   "outcome": "ANSWER",
+   "citations": [
+    {
+     "recordId": "PLAN-PRE-349",
+     "value": true
+    }
+   ],
+   "expected": {
+    "outcome": "ANSWER",
+    "recordId": "PLAN-PRE-349",
+    "value": true
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G11",
+   "outcome": "ANSWER",
+   "citations": [
+    {
+     "recordId": "PLAN-PRE-239",
+     "value": 28
+    }
+   ],
+   "expected": {
+    "outcome": "ANSWER",
+    "recordId": "PLAN-PRE-239",
+    "value": 28
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G12",
+   "outcome": "ANSWER",
+   "citations": [
+    {
+     "recordId": "PLAN-PRE-199",
+     "value": 199
+    }
+   ],
+   "expected": {
+    "outcome": "ANSWER",
+    "recordId": "PLAN-PRE-199",
+    "value": 199
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G13",
+   "outcome": "ANSWER",
+   "citations": [
+    {
+     "recordId": "PLAN-PRE-399",
+     "value": "64 kbps"
+    }
+   ],
+   "expected": {
+    "outcome": "ANSWER",
+    "recordId": "PLAN-PRE-399",
+    "value": "64 kbps"
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G14",
+   "outcome": "NO_RECORD",
+   "citations": [],
+   "expected": {
+    "outcome": "NO_RECORD"
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G15",
+   "outcome": "ANSWER",
+   "citations": [
+    {
+     "recordId": "PLAN-POST-1499",
+     "value": 300
+    }
+   ],
+   "expected": {
+    "outcome": "ANSWER",
+    "recordId": "PLAN-POST-1499",
+    "value": 300
+   },
+   "latencyMs": 1
+  },
+  {
+   "id": "G16",
+   "outcome": "ANSWER",
+   "citations": [
+    {
+     "recordId": "PLAN-POST-499",
+     "value": 75
+    }
+   ],
+   "expected": {
+    "outcome": "OUT_OF_SCOPE"
+   },
+   "latencyMs": 1
+  }
+ ]
+}

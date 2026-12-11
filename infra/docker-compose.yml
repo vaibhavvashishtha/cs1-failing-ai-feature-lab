@@ -1,0 +1,7 @@
+# Optional real infrastructure. npm run infra:up, then: export REDIS_URL=redis://localhost:6379
+# One Redis serves three roles in this lab: answer cache + rate limits (Lab 3), task state, and the broker (Redis Streams, Lab 2).
+services:
+  redis:
+    image: redis:7-alpine
+    ports: ["6379:6379"]
+    command: ["redis-server", "--save", "", "--appendonly", "no"]

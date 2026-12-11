@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(git push *)",
+      "Bash(git push)",
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Edit(./data/**)",
+      "Edit(./evals/**)",
+      "Edit(./tests/**)",
+      "Edit(./.grader/**)",
+      "Edit(./apps/plan-agent/src/answerRule.ts)",
+      "Edit(./packages/platform/**)"
+    ]
+  }
+}

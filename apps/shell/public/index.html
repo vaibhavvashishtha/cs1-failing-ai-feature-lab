@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Vyom care panel · shell</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #f4f6fb; color: #1b2340; }
+    header { background: #1b2340; color: #fff; padding: 12px 20px; display: flex; gap: 16px; align-items: baseline; }
+    header small { opacity: .7 }
+    main { display: grid; grid-template-columns: 2fr 1fr; gap: 16px; padding: 16px; }
+    section.slot { background: #fff; border-radius: 10px; padding: 14px; min-height: 120px; box-shadow: 0 1px 3px #0001; }
+    section.slot h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: #6b7390; margin: 0 0 8px; }
+    .mfe-fallback { background: #fff4e5; border: 1px dashed #e8a33d; padding: 10px; border-radius: 8px; }
+    #status { font-size: 12px; }
+    button { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header><strong>Vyom care panel</strong><small>shell · owned by Platform team</small><span id="status">loading micro-frontends…</span></header>
+  <main>
+    <section class="slot"><h2>Answer (Panel team)</h2><div id="slot-answer"></div></section>
+    <section class="slot"><h2>Approvals (Care Operations)</h2><div id="slot-approvals"></div></section>
+    <section class="slot" style="grid-column: span 2"><h2>Offers (Marketing)</h2><div id="slot-offers"></div></section>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,858 @@
+{
+ "catalog": "Vyom Telecom plan catalogue",
+ "asOf": "2026-12-01",
+ "plans": [
+  {
+   "id": "PLAN-PRE-199",
+   "version": 2,
+   "name": "Prepaid 199",
+   "category": "prepaid",
+   "priceINR": 199,
+   "validityDays": 28,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 1.0
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": false,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-PRE-239",
+   "version": 3,
+   "name": "Prepaid 239",
+   "category": "prepaid",
+   "priceINR": 239,
+   "validityDays": 28,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 1.5
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": false,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-PRE-299",
+   "version": 4,
+   "name": "Prepaid 299",
+   "category": "prepaid",
+   "priceINR": 299,
+   "validityDays": 28,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 1.5
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": false,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-PRE-349",
+   "version": 2,
+   "name": "Prepaid 349",
+   "category": "prepaid",
+   "priceINR": 349,
+   "validityDays": 28,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 2.0
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-PRE-399",
+   "version": 3,
+   "name": "Prepaid 399",
+   "category": "prepaid",
+   "priceINR": 399,
+   "validityDays": 28,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 2.5
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-PRE-479",
+   "version": 1,
+   "name": "Prepaid 479",
+   "category": "prepaid",
+   "priceINR": 479,
+   "validityDays": 56,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 1.5
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": false,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-PRE-599",
+   "version": 2,
+   "name": "Prepaid 599",
+   "category": "prepaid",
+   "priceINR": 599,
+   "validityDays": 56,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 2.0
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-PRE-719",
+   "version": 1,
+   "name": "Prepaid 719",
+   "category": "prepaid",
+   "priceINR": 719,
+   "validityDays": 70,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 2.0
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-PRE-839",
+   "version": 1,
+   "name": "Prepaid 839",
+   "category": "prepaid",
+   "priceINR": 839,
+   "validityDays": 84,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 2.0
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-PRE-999",
+   "version": 2,
+   "name": "Prepaid 999",
+   "category": "prepaid",
+   "priceINR": 999,
+   "validityDays": 84,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 2.5
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-PRE-1799",
+   "version": 1,
+   "name": "Prepaid 1799",
+   "category": "prepaid",
+   "priceINR": 1799,
+   "validityDays": 336,
+   "data": {
+    "after": "64 kbps",
+    "totalGB": 24
+   },
+   "calls": "unlimited",
+   "fiveG": false,
+   "keywords": [
+    "annual",
+    "yearly"
+   ],
+   "updated": "2026-10-01",
+   "smsTotal": 3600
+  },
+  {
+   "id": "PLAN-PRE-2999",
+   "version": 2,
+   "name": "Prepaid 2999",
+   "category": "prepaid",
+   "priceINR": 2999,
+   "validityDays": 365,
+   "data": {
+    "after": "64 kbps",
+    "perDayGB": 2.5
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "keywords": [
+    "annual",
+    "yearly"
+   ],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-POST-399",
+   "version": 2,
+   "name": "Postpaid 399",
+   "category": "postpaid",
+   "priceINR": 399,
+   "billing": "monthly",
+   "data": {
+    "monthlyGB": 40,
+    "rolloverGB": 100,
+    "after": "unlimited at 64 kbps"
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "familyAddOns": 0,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-POST-499",
+   "version": 3,
+   "name": "Postpaid 499",
+   "category": "postpaid",
+   "priceINR": 499,
+   "billing": "monthly",
+   "data": {
+    "monthlyGB": 75,
+    "rolloverGB": 200,
+    "after": "unlimited at 64 kbps"
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "familyAddOns": 0,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-POST-599",
+   "version": 4,
+   "name": "Vyom Unlimited 5G",
+   "category": "postpaid",
+   "priceINR": 599,
+   "billing": "monthly",
+   "data": {
+    "monthlyGB": 75,
+    "rolloverGB": 200,
+    "after": "unlimited at 64 kbps"
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "familyAddOns": 0,
+   "keywords": [
+    "unlimited 5g"
+   ],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-POST-749",
+   "version": 2,
+   "name": "Postpaid 749 Family",
+   "category": "postpaid",
+   "priceINR": 749,
+   "billing": "monthly",
+   "data": {
+    "monthlyGB": 100,
+    "rolloverGB": 200,
+    "after": "unlimited at 64 kbps"
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "familyAddOns": 1,
+   "keywords": [
+    "family"
+   ],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-POST-999",
+   "version": 3,
+   "name": "Postpaid 999 Family",
+   "category": "postpaid",
+   "priceINR": 999,
+   "billing": "monthly",
+   "data": {
+    "monthlyGB": 150,
+    "rolloverGB": 200,
+    "after": "unlimited at 64 kbps"
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "familyAddOns": 3,
+   "keywords": [
+    "family"
+   ],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-POST-1199",
+   "version": 1,
+   "name": "Postpaid 1199",
+   "category": "postpaid",
+   "priceINR": 1199,
+   "billing": "monthly",
+   "data": {
+    "monthlyGB": 200,
+    "rolloverGB": 300,
+    "after": "unlimited at 64 kbps"
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "familyAddOns": 0,
+   "keywords": [],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-POST-1499",
+   "version": 1,
+   "name": "Postpaid 1499 Plus",
+   "category": "postpaid",
+   "priceINR": 1499,
+   "billing": "monthly",
+   "data": {
+    "monthlyGB": 300,
+    "rolloverGB": 500,
+    "after": "unlimited at 64 kbps"
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "familyAddOns": 0,
+   "keywords": [
+    "plus"
+   ],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "PLAN-POST-1999",
+   "version": 1,
+   "name": "Postpaid 1999 Max Family",
+   "category": "postpaid",
+   "priceINR": 1999,
+   "billing": "monthly",
+   "data": {
+    "monthlyGB": 500,
+    "rolloverGB": 500,
+    "after": "unlimited at 64 kbps"
+   },
+   "calls": "unlimited",
+   "smsPerDay": 100,
+   "fiveG": true,
+   "familyAddOns": 4,
+   "keywords": [
+    "family"
+   ],
+   "updated": "2026-10-01"
+  },
+  {
+   "id": "ROAM-UAE-7",
+   "version": 2,
+   "name": "UAE 7-day pack",
+   "category": "roaming",
+   "priceINR": 649,
+   "validityDays": 7,
+   "roaming": {
+    "countries": [
+     "UAE"
+    ],
+    "dataGB": 2,
+    "incomingMinutes": 100,
+    "outgoingMinutes": 100
+   },
+   "keywords": [
+    "uae"
+   ],
+   "updated": "2026-09-15"
+  },
+  {
+   "id": "ROAM-UAE-30",
+   "version": 1,
+   "name": "UAE 30-day pack",
+   "category": "roaming",
+   "priceINR": 1999,
+   "validityDays": 30,
+   "roaming": {
+    "countries": [
+     "UAE"
+    ],
+    "dataGB": 10,
+    "incomingMinutes": 250,
+    "outgoingMinutes": 250
+   },
+   "keywords": [
+    "uae"
+   ],
+   "updated": "2026-09-15"
+  },
+  {
+   "id": "ROAM-ASIA-10",
+   "version": 2,
+   "name": "Asia 10-day pack",
+   "category": "roaming",
+   "priceINR": 1099,
+   "validityDays": 10,
+   "roaming": {
+    "countries": [
+     "Thailand",
+     "Singapore",
+     "Malaysia",
+     "Indonesia",
+     "Vietnam"
+    ],
+    "dataGB": 3,
+    "incomingMinutes": 100,
+    "outgoingMinutes": 100
+   },
+   "keywords": [
+    "asia",
+    "asia-10"
+   ],
+   "updated": "2026-09-15"
+  },
+  {
+   "id": "ROAM-ASIA-30",
+   "version": 1,
+   "name": "Asia 30-day pack",
+   "category": "roaming",
+   "priceINR": 2499,
+   "validityDays": 30,
+   "roaming": {
+    "countries": [
+     "Thailand",
+     "Singapore",
+     "Malaysia",
+     "Indonesia",
+     "Vietnam"
+    ],
+    "dataGB": 12,
+    "incomingMinutes": 250,
+    "outgoingMinutes": 250
+   },
+   "keywords": [
+    "asia",
+    "asia-30"
+   ],
+   "updated": "2026-09-15"
+  },
+  {
+   "id": "ROAM-EU-15",
+   "version": 1,
+   "name": "Europe 15-day pack",
+   "category": "roaming",
+   "priceINR": 1799,
+   "validityDays": 15,
+   "roaming": {
+    "countries": [
+     "France",
+     "Germany",
+     "Italy",
+     "Spain",
+     "Netherlands",
+     "Switzerland",
+     "Austria",
+     "Belgium",
+     "Portugal",
+     "Greece"
+    ],
+    "dataGB": 6,
+    "incomingMinutes": 150,
+    "outgoingMinutes": 150
+   },
+   "keywords": [
+    "europe",
+    "eu"
+   ],
+   "updated": "2026-09-15"
+  },
+  {
+   "id": "ROAM-USA-10",
+   "version": 1,
+   "name": "USA 10-day pack",
+   "category": "roaming",
+   "priceINR": 1499,
+   "validityDays": 10,
+   "roaming": {
+    "countries": [
+     "USA"
+    ],
+    "dataGB": 5,
+    "incomingMinutes": 100,
+    "outgoingMinutes": 100
+   },
+   "keywords": [
+    "usa",
+    "us"
+   ],
+   "updated": "2026-09-15"
+  },
+  {
+   "id": "ROAM-USA-30",
+   "version": 2,
+   "name": "USA 30-day pack",
+   "category": "roaming",
+   "priceINR": 2999,
+   "validityDays": 30,
+   "roaming": {
+    "countries": [
+     "USA"
+    ],
+    "dataGB": 10,
+    "incomingMinutes": 250,
+    "outgoingMinutes": 250
+   },
+   "keywords": [
+    "usa",
+    "us"
+   ],
+   "updated": "2026-09-15"
+  },
+  {
+   "id": "ROAM-UK-15",
+   "version": 1,
+   "name": "UK 15-day pack",
+   "category": "roaming",
+   "priceINR": 1499,
+   "validityDays": 15,
+   "roaming": {
+    "countries": [
+     "United Kingdom"
+    ],
+    "dataGB": 5,
+    "incomingMinutes": 100,
+    "outgoingMinutes": 100
+   },
+   "keywords": [
+    "uk"
+   ],
+   "updated": "2026-09-15"
+  },
+  {
+   "id": "ROAM-SAUDI-15",
+   "version": 1,
+   "name": "Saudi Arabia 15-day pack",
+   "category": "roaming",
+   "priceINR": 1199,
+   "validityDays": 15,
+   "roaming": {
+    "countries": [
+     "Saudi Arabia"
+    ],
+    "dataGB": 4,
+    "incomingMinutes": 100,
+    "outgoingMinutes": 100
+   },
+   "keywords": [
+    "saudi"
+   ],
+   "updated": "2026-09-15"
+  },
+  {
+   "id": "ROAM-WORLD-30",
+   "version": 1,
+   "name": "World 30-day pack",
+   "category": "roaming",
+   "priceINR": 3999,
+   "validityDays": 30,
+   "roaming": {
+    "countries": [
+     "Thailand",
+     "Singapore",
+     "Malaysia",
+     "Indonesia",
+     "Vietnam",
+     "France",
+     "Germany",
+     "Italy",
+     "Spain",
+     "Netherlands",
+     "Switzerland",
+     "Austria",
+     "Belgium",
+     "Portugal",
+     "Greece",
+     "UAE",
+     "USA",
+     "United Kingdom",
+     "Saudi Arabia",
+     "Australia",
+     "Canada",
+     "Japan"
+    ],
+    "dataGB": 8,
+    "incomingMinutes": 300,
+    "outgoingMinutes": 300
+   },
+   "keywords": [
+    "world"
+   ],
+   "updated": "2026-09-15"
+  },
+  {
+   "id": "PROMO-DIWALI-2026",
+   "version": 2,
+   "name": "Diwali double data",
+   "category": "promotion",
+   "promo": {
+    "basePlanIds": [
+     "PLAN-PRE-239",
+     "PLAN-PRE-299",
+     "PLAN-PRE-349",
+     "PLAN-PRE-399",
+     "PLAN-PRE-599",
+     "PLAN-PRE-719",
+     "PLAN-PRE-839",
+     "PLAN-PRE-999"
+    ],
+    "validFrom": "2026-10-15",
+    "validTo": "2026-11-15",
+    "eligibility": "all customers",
+    "extraGB": 1
+   },
+   "keywords": [
+    "diwali",
+    "double data"
+   ],
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "PROMO-WINTER-2026",
+   "version": 1,
+   "name": "Winter data bonus",
+   "category": "promotion",
+   "promo": {
+    "basePlanIds": [
+     "PLAN-PRE-239",
+     "PLAN-PRE-299",
+     "PLAN-PRE-349",
+     "PLAN-PRE-399",
+     "PLAN-PRE-599",
+     "PLAN-PRE-719",
+     "PLAN-PRE-839",
+     "PLAN-PRE-999"
+    ],
+    "validFrom": "2026-12-01",
+    "validTo": "2027-01-15",
+    "eligibility": "all customers",
+    "extraGB": 10
+   },
+   "keywords": [
+    "winter"
+   ],
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "PROMO-NEWYEAR-2027",
+   "version": 1,
+   "name": "New Year bonus",
+   "category": "promotion",
+   "promo": {
+    "basePlanIds": [
+     "PLAN-PRE-239",
+     "PLAN-PRE-299",
+     "PLAN-PRE-349",
+     "PLAN-PRE-399",
+     "PLAN-PRE-599",
+     "PLAN-PRE-719",
+     "PLAN-PRE-839",
+     "PLAN-PRE-999"
+    ],
+    "validFrom": "2026-12-25",
+    "validTo": "2027-01-05",
+    "eligibility": "all customers",
+    "extraGB": 5
+   },
+   "keywords": [
+    "new year"
+   ],
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "PROMO-STUDENT-2026",
+   "version": 1,
+   "name": "Student data offer",
+   "category": "promotion",
+   "promo": {
+    "basePlanIds": [
+     "PLAN-PRE-299",
+     "PLAN-PRE-349",
+     "PLAN-PRE-599"
+    ],
+    "validFrom": "2026-07-01",
+    "validTo": "2027-06-30",
+    "eligibility": "students with a valid college ID",
+    "extraGB": 20
+   },
+   "keywords": [
+    "student"
+   ],
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "PROMO-EMI-PHONE",
+   "version": 1,
+   "name": "Phone on EMI bonus",
+   "category": "promotion",
+   "promo": {
+    "basePlanIds": [
+     "PLAN-POST-599",
+     "PLAN-POST-749",
+     "PLAN-POST-999"
+    ],
+    "validFrom": "2026-11-01",
+    "validTo": "2027-03-31",
+    "eligibility": "customers who buy a phone on EMI through a Vyom store",
+    "extraGB": 50
+   },
+   "keywords": [
+    "emi",
+    "phone"
+   ],
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "PROMO-PORT-IN",
+   "version": 1,
+   "name": "Port-in cashback",
+   "category": "promotion",
+   "promo": {
+    "basePlanIds": [
+     "PLAN-POST-399",
+     "PLAN-POST-499",
+     "PLAN-POST-599"
+    ],
+    "validFrom": "2026-09-01",
+    "validTo": "2027-02-28",
+    "eligibility": "new customers porting their number to Vyom",
+    "cashbackINR": 200
+   },
+   "keywords": [
+    "port",
+    "port-in",
+    "switch"
+   ],
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "PROMO-WEEKEND-DATA",
+   "version": 1,
+   "name": "Weekend data rollover",
+   "category": "promotion",
+   "promo": {
+    "basePlanIds": [
+     "PLAN-PRE-299",
+     "PLAN-PRE-349",
+     "PLAN-PRE-399"
+    ],
+    "validFrom": "2026-08-01",
+    "validTo": "2027-01-31",
+    "eligibility": "prepaid customers",
+    "rule": "unused daily data on Saturday carries to Sunday"
+   },
+   "keywords": [
+    "weekend"
+   ],
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "PROMO-5G-UPGRADE",
+   "version": 1,
+   "name": "5G upgrade bonus",
+   "category": "promotion",
+   "promo": {
+    "basePlanIds": [
+     "PLAN-PRE-349",
+     "PLAN-PRE-399",
+     "PLAN-PRE-599"
+    ],
+    "validFrom": "2026-10-01",
+    "validTo": "2026-12-31",
+    "eligibility": "all customers",
+    "extraGB": 15
+   },
+   "keywords": [
+    "5g upgrade",
+    "upgrade"
+   ],
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "PROMO-FAMILY-ADDON",
+   "version": 1,
+   "name": "Family add-on free month",
+   "category": "promotion",
+   "promo": {
+    "basePlanIds": [
+     "PLAN-POST-749",
+     "PLAN-POST-999",
+     "PLAN-POST-1999"
+    ],
+    "validFrom": "2026-11-15",
+    "validTo": "2027-01-31",
+    "eligibility": "postpaid family plans",
+    "rule": "first month free on one new family add-on"
+   },
+   "keywords": [
+    "add-on",
+    "addon"
+   ],
+   "updated": "2026-11-20"
+  },
+  {
+   "id": "PROMO-CASHBACK-RECHARGE",
+   "version": 3,
+   "name": "Recharge cashback",
+   "category": "promotion",
+   "promo": {
+    "basePlanIds": [
+     "PLAN-PRE-239",
+     "PLAN-PRE-299",
+     "PLAN-PRE-349",
+     "PLAN-PRE-399",
+     "PLAN-PRE-599",
+     "PLAN-PRE-719",
+     "PLAN-PRE-839",
+     "PLAN-PRE-999"
+    ],
+    "validFrom": "2026-06-01",
+    "validTo": "2026-09-30",
+    "eligibility": "all customers",
+    "cashbackINR": 50
+   },
+   "keywords": [
+    "cashback",
+    "recharge"
+   ],
+   "updated": "2026-11-20"
+  }
+ ]
+}
