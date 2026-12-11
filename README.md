@@ -2,7 +2,9 @@
 
 upGrad AI-Native Full-Stack · **Case Study 1: Debugging a Failing AI Feature** (Sat 12 Dec 2026).
 
-Vyom Telecom's grounded answer panel (Session 7, then the A2A session) went national. In its first four days it froze, sent customers two
+Vyom Telecom's care agents use a grounded AI answer panel: every answer cites a plan record, and low-confidence answers wait
+for a supervisor. Three teams own the parts, and their agents talk over A2A (JSON messages over HTTP). No earlier session is
+needed. The panel went national. In its first four days it froze, sent customers two
 SMS for one approval, quoted an old price, blanked the whole panel and started answering questions it should refuse. None of
 that was the model's fault. Each failure is a missing piece of engineering around the model. You fix one per lab:
 

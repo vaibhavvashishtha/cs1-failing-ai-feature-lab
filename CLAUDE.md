@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 Lab repo for upGrad AI-Native Full-Stack, Case Study 1: "Debugging a Failing AI Feature". Vyom Telecom's grounded answer panel
-(Session 7 and the A2A session) went national and failed on a Friday. Five incidents, five labs, one engineering fix each.
+(every answer cites a plan record; three teams' agents talk over A2A) went national and failed on a Friday. Five incidents, five labs, one engineering fix each.
 
 Stack: Node 22, TypeScript (tsx), Fastify, vitest. Redis and the broker are behind ports in `packages/platform`
 (in-memory by default, real Redis when REDIS_URL is set). The model is scripted (no key, no network) unless MODEL=openrouter.
