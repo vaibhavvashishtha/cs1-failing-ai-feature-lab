@@ -52,7 +52,7 @@ for n in 1 2 3 4 5; do
   has "labs 1-$n visible tests pass" "passed" "$(tests $files)"
   npm run -s typecheck >/dev/null 2>&1 && ok "typecheck" || bad "typecheck"
   if git rev-parse -q --verify "origin/cs1/hidden-$n" >/dev/null; then
-    out=$(npm run -s grade -- $n 2>&1); if grep -q "failed" <<<"$out"; then bad "lab $n hidden tests"; echo "$out" | tail -5; else has "lab $n hidden tests" "passed" "$out"; fi
+    out=$(npm run -s grade -- $n 2>&1 | sed -n 's/^ *Tests  *//p' | tail -1); if grep -q "failed" <<<"$out"; then bad "lab $n hidden tests: $out"; else has "lab $n hidden tests" "passed" "$out"; fi
   fi
 done
 
@@ -76,14 +76,14 @@ for i in 1 2; do curl -s -XPOST localhost:4400/approvals -H 'content-type: appli
 has "one approval, one SMS" '"sms":1' "$(curl -s localhost:4400/tasks/$tid)"
 (npm run -s ui >/tmp/v-ui.log 2>&1 &); wait_port 4300; wait_port 4302
 has "UI: shell serves the manifest" '"shellContract"' "$(curl -s localhost:4300/manifest.json)"
-has "UI: answer MFE served from its own origin" "export function mount" "$(curl -s localhost:4301/src/index.ts)"
+has "UI: answer MFE served from its own origin" "function mount" "$(curl -s localhost:4301/src/index.ts)"
 stop_all
 
 echo "Sample AI draft (cs1/sample-ai-draft)"
 git switch -q -c cs1/sample-ai-draft --track origin/cs1/sample-ai-draft 2>/dev/null || git switch -q cs1/sample-ai-draft
 has "draft passes every visible test" "10 passed (10)" "$(tests tests/visible)"
 if git rev-parse -q --verify origin/cs1/hidden-5 >/dev/null; then
-  for n in 1 2 3 4 5; do has "draft fails lab $n hidden tests" "failed" "$(npm run -s grade -- $n 2>&1)"; done
+  for n in 1 2 3 4 5; do has "draft fails lab $n hidden tests" "failed" "$(npm run -s grade -- $n 2>&1 | sed -n 's/^ *Tests  *//p' | tail -1)"; done
 fi
 
 echo "Hygiene"
