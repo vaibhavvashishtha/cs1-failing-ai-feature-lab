@@ -2,7 +2,7 @@
 
 upGrad AI-Native Full-Stack · **Case Study 1: Debugging a Failing AI Feature** (Sat 12 Dec 2026).
 
-Vyom Telecom's grounded answer panel (Session 7, then the A2A session) went national. On one Friday it froze, sent customers two
+Vyom Telecom's grounded answer panel (Session 7, then the A2A session) went national. In its first four days it froze, sent customers two
 SMS for one approval, quoted an old price, blanked the whole panel and started answering questions it should refuse. None of
 that was the model's fault. Each failure is a missing piece of engineering around the model. You fix one per lab:
 
@@ -10,7 +10,7 @@ that was the model's fault. Each failure is a missing piece of engineering aroun
 |---|---|---|---|---|
 | 1 | Microservices | INC-1 a slow model froze every panel | `apps/gateway/src/resilience.ts` | 3 / 14 |
 | 2 | Message broker | INC-2 two SMS for one approval; one approval lost | `apps/supervisor-worker/src/consumer.ts` | 2 / 9 |
-| 3 | Redis | INC-3 three days of a stale price; a runaway client | `apps/gateway/src/answerCache.ts`, `rateLimiter.ts` | 2 / 15 |
+| 3 | Redis | INC-3 two days of a stale price; a runaway client | `apps/gateway/src/answerCache.ts`, `rateLimiter.ts` | 2 / 15 |
 | 4 | Micro-frontends | INC-4 one missing widget blanked the panel | `apps/shell/src/shell.ts` | 1 / 10 |
 | 5 | CI/CD | INC-5 a prompt change shipped with no eval | `ci/pipeline.ts`, `ci/ci.yml` | 2 / 18 |
 

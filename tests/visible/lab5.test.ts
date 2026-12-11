@@ -1,4 +1,4 @@
-// Lab 5 · Incident INC-5 (Fri 17:00): a "simplified" scope guard shipped. Unit tests passed. The panel started answering
+// Lab 5 · Incident INC-5 (day 1, 17:00): a "simplified" scope guard shipped. Unit tests passed. The panel started answering
 // "Is Jio cheaper?" with a Vyom data allowance. Nothing in the pipeline looked at what the AI said. Red on main.
 import { describe, it, expect } from "vitest";
 import { readFileSync } from "node:fs";

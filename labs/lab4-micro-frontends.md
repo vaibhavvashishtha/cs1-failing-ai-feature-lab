@@ -1,6 +1,6 @@
 # Lab 4 · Micro-frontends: three teams, one panel, no single point of failure
 
-**Incident INC-4, Tue 09:30.** Marketing added an "offers" widget to the shell's manifest before deploying it. The shell loaded
+**Incident INC-4, day 4, 09:30.** Marketing added an "offers" widget to the shell's manifest before deploying it. The shell loaded
 remotes one after another and awaited each; the missing one threw, and the whole care panel went blank for 40 minutes.
 The answer and approvals panes were fine the whole time.
 

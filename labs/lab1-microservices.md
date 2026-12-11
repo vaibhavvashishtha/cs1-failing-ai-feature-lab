@@ -1,6 +1,6 @@
 # Lab 1 · Microservices: call another service without letting it take you down
 
-**Incident INC-1, Fri 18:05.** The model provider behind the Plan Answer Agent slowed to 30 s per answer. The Answer Gateway
+**Incident INC-1, rollout day 1 (a Friday), 18:05.** The model provider behind the Plan Answer Agent slowed to 30 s per answer. The Answer Gateway
 waited on every call. Within four minutes every care agent's panel was frozen, and when the provider came back, the pile of
 waiting calls hit it at once and knocked it over again.
 

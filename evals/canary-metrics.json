@@ -1,5 +1,5 @@
 {
-  "_about": "Friday 17:00 to 17:20 IST: baseline = v7 on 95% of the care floor, canary = the Friday prompt on 5%.",
+  "_about": "Day 1 (Friday) 17:00 to 17:20 IST: baseline = v7 on 95% of the care floor, canary = the Friday prompt on 5%.",
   "baseline": { "requests": 3800, "errors": 19, "p95Ms": 820, "groundedRate": 1.0 },
   "canary": { "requests": 200, "errors": 1, "p95Ms": 860, "groundedRate": 0.81 },
   "policy": { "minRequests": 100, "maxErrorRateDelta": 0.01, "maxP95Ratio": 1.5, "minGroundedRate": 0.98 }

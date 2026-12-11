@@ -1,4 +1,4 @@
-// Lab 1 · Incident INC-1 (Fri 18:05): the model provider slowed to 30 s per answer. The gateway waited, every care agent's
+// Lab 1 · Incident INC-1 (day 1, 18:05): the model provider slowed to 30 s per answer. The gateway waited, every care agent's
 // panel froze, and when the provider came back the retries made it worse. These tests replay it. Red on main.
 import { describe, it, expect } from "vitest";
 import { callWithResilience, CircuitBreaker, CircuitOpenError, HttpError, TimeoutError } from "@lab/apps/gateway/src/resilience.ts";

@@ -1,6 +1,6 @@
 # Lab 3 · Redis: cache the model, and cap what one client can spend
 
-**Incident INC-3, Mon 10:15.** On 10 Dec the catalogue team moved Prepaid 299 to ₹319. For three days the panel kept saying ₹299:
+**Incident INC-3, day 3, 10:15.** On day 1 the catalogue team moved Prepaid 299 to ₹319 (catalogue version 2026-12-10). Two days later the panel still said ₹299:
 answers were cached forever, under a key that didn't know the catalogue had changed. The same morning a looping script called
 `/ask` 40,000 times and burned the month's model budget before lunch.
 

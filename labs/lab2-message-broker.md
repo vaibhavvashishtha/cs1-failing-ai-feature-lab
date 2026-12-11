@@ -1,6 +1,6 @@
 # Lab 2 · Message broker: never lose an approval, never apply it twice
 
-**Incident INC-2, Fri 18:40.** Kiran approved a paused answer (D7, the 599 plan). The network retried the request, both copies
+**Incident INC-2, day 1, 18:40.** Kiran approved a paused answer (D7, the 599 plan). The network retried the request, both copies
 reached the worker, and the customer got the plan change SMS twice. An hour later the SMS gateway timed out during another
 approval: the worker had already acked the message, so the approval was simply gone.
 

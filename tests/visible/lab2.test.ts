@@ -1,4 +1,4 @@
-// Lab 2 · Incident INC-2 (Fri 18:40): Kiran approved a paused answer once; the customer got the plan change SMS twice.
+// Lab 2 · Incident INC-2 (day 1, 18:40): Kiran approved a paused answer once; the customer got the plan change SMS twice.
 // Another approval vanished when the SMS gateway timed out. These tests replay both. Red on main.
 import { describe, it, expect } from "vitest";
 import { MemoryBroker, MemoryKV } from "@lab/packages/platform/src/index.ts";

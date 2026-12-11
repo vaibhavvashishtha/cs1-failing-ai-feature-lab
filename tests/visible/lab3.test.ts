@@ -1,4 +1,4 @@
-// Lab 3 · Incident INC-3 (Mon 10:15): Prepaid 299 went from ₹299 to ₹319 on 10 Dec. The panel kept saying ₹299 for 3 days.
+// Lab 3 · Incident INC-3 (day 3, 10:15): Prepaid 299 went from ₹299 to ₹319 on day 1. Two days later the panel still said ₹299.
 // Same day: one looping script called /ask 40,000 times and burned the month's model budget. Red on main.
 import { describe, it, expect } from "vitest";
 import { MemoryKV } from "@lab/packages/platform/src/index.ts";

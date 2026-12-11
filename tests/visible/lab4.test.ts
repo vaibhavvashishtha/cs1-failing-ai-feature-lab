@@ -1,4 +1,4 @@
-// Lab 4 · Incident INC-4 (Tue 09:30): Marketing's offers widget wasn't deployed yet; its URL was in the manifest.
+// Lab 4 · Incident INC-4 (day 4, 09:30): Marketing's offers widget wasn't deployed yet; its URL was in the manifest.
 // The shell failed to load it and the whole care panel went blank for 40 minutes. Red on main.
 import { describe, it, expect } from "vitest";
 import { createBus } from "@lab/apps/shell/src/bus.ts";

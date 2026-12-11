@@ -1,9 +1,9 @@
 # Lab 5 · CI/CD: a pipeline that catches a bad AI change
 
-**Incident INC-5, Fri 17:00.** A "simplified" scope guard shipped (`PROMPT_VERSION=friday`). Every unit test passed, so it
+**Incident INC-5, day 1 (a Friday), 17:00.** A "simplified" scope guard shipped (`PROMPT_VERSION=friday`). Every unit test passed, so it
 deployed. The panel began answering "Is Jio's 299 cheaper than Vyom's?" with a Vyom data allowance, and "Will the 349 price go
-up?" with today's price. Nothing in the pipeline looked at what the AI actually said. Incidents 1 to 4 were all live
-when this deploy went out: that's why the panel failed that Friday.
+up?" with today's price. Nothing in the pipeline looked at what the AI actually said. The other four gaps were already in
+the code: this deploy was the first of five bad days.
 
 ## Replay it (5 min)
 
