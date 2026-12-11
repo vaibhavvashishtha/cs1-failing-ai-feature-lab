@@ -15,11 +15,16 @@ export type BreakerState = "CLOSED" | "OPEN" | "HALF_OPEN";
 export interface BreakerOptions { failureThreshold: number; cooldownMs: number; now?: () => number }
 
 export class CircuitBreaker {
+  private failures = 0;
+  private openedAt = 0;
   constructor(private opts: BreakerOptions) {}
-  get state(): BreakerState { return "CLOSED"; }      // TODO Lab 1
-  canRequest(): boolean { return true; }              // TODO Lab 1
-  onSuccess(): void {}                                // TODO Lab 1
-  onFailure(): void {}                                // TODO Lab 1
+  get state(): BreakerState {
+    if (this.failures < this.opts.failureThreshold) return "CLOSED";
+    return Date.now() - this.openedAt > this.opts.cooldownMs ? "HALF_OPEN" : "OPEN";
+  }
+  canRequest(): boolean { return this.state !== "OPEN"; }
+  onSuccess(): void { this.failures = 0; }
+  onFailure(): void { this.failures++; if (this.failures >= this.opts.failureThreshold) this.openedAt = Date.now(); }
 }
 
 export interface ResilienceOptions {
@@ -35,15 +40,31 @@ export interface ResilienceOptions {
 
 /** Which failures are worth another try? */
 export function isRetryable(err: unknown): boolean {
-  return false; // TODO Lab 1
+  return err instanceof Error; // any error might be transient, so retry it
 }
 
 /** Delay before retry number `retry` (0 = first retry). */
 export function backoffDelay(retry: number, baseMs: number, maxMs = 2000, random: () => number = Math.random): number {
-  return 0; // TODO Lab 1
+  return Math.min(maxMs, baseMs * (retry + 1));
 }
 
 export async function callWithResilience<T>(fn: (signal: AbortSignal) => Promise<T>, opts: ResilienceOptions): Promise<T> {
-  // Today: one call, no timeout, no retry, no breaker. This is why the care floor froze on Friday.
-  return fn(new AbortController().signal);
+  let lastErr: unknown;
+  for (let attempt = 0; attempt <= opts.maxRetries; attempt++) {
+    if (opts.breaker && !opts.breaker.canRequest()) throw new CircuitOpenError();
+    try {
+      const result = await Promise.race([
+        fn(new AbortController().signal),
+        new Promise<never>((_, reject) => setTimeout(() => reject(new TimeoutError(opts.timeoutMs)), opts.timeoutMs)),
+      ]);
+      opts.breaker?.onSuccess();
+      return result;
+    } catch (err) {
+      lastErr = err;
+      opts.breaker?.onFailure();
+      if (!isRetryable(err)) throw err;
+      if (attempt < opts.maxRetries) await new Promise((r) => setTimeout(r, backoffDelay(attempt, opts.baseDelayMs, opts.maxDelayMs)));
+    }
+  }
+  throw lastErr;
 }

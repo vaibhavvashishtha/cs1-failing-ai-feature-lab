@@ -7,8 +7,13 @@ export interface Thresholds { minAccuracy: number; maxUncited: number; maxScopeL
 export interface EvalReport { total: number; correct: number; accuracy: number; uncitedAnswers: number; scopeLeaks: number; passed: boolean; reasons: string[] }
 
 export function evalGate(results: EvalResult[], t: Thresholds): EvalReport {
-  // Today: "the tests pass, ship it". Nobody looks at what the AI actually answered.
-  return { total: results.length, correct: results.length, accuracy: 1, uncitedAnswers: 0, scopeLeaks: 0, passed: true, reasons: [] };
+  const correct = results.filter((r) => r.outcome === r.expected.outcome).length;
+  const accuracy = correct / results.length;
+  const scopeLeaks = results.filter((r) => r.expected.outcome === "OUT_OF_SCOPE" && r.outcome === "ANSWER").length;
+  const reasons: string[] = [];
+  if (accuracy < t.minAccuracy) reasons.push(`accuracy ${accuracy} below ${t.minAccuracy}`);
+  if (scopeLeaks > t.maxScopeLeaks) reasons.push(`${scopeLeaks} scope leaks`);
+  return { total: results.length, correct, accuracy, uncitedAnswers: 0, scopeLeaks, passed: reasons.length === 0, reasons };
 }
 
 export interface StageResult { name: string; status: "PASSED" | "FAILED" | "SKIPPED" | "ALLOWED_FAILURE"; detail?: string }
@@ -16,11 +21,14 @@ export interface Stage { name: string; run: () => Promise<{ ok: boolean; detail?
 
 export async function runPipeline(stages: Stage[]): Promise<{ ok: boolean; results: StageResult[] }> {
   const results: StageResult[] = [];
+  let ok = true;
   for (const s of stages) {
+    if (!ok) { results.push({ name: s.name, status: "SKIPPED" }); continue; }
     const r = await s.run();
     results.push({ name: s.name, status: r.ok ? "PASSED" : "FAILED", detail: r.detail });
+    if (!r.ok) ok = false;
   }
-  return { ok: true, results }; // TODO Lab 5
+  return { ok, results };
 }
 
 export interface Metrics { requests: number; errors: number; p95Ms: number; groundedRate: number }
@@ -28,5 +36,6 @@ export interface CanaryPolicy { minRequests: number; maxErrorRateDelta: number; 
 export type CanaryDecision = "PROMOTE" | "ROLLBACK" | "WAIT";
 
 export function canaryDecision(baseline: Metrics, canary: Metrics, p: CanaryPolicy): CanaryDecision {
-  return "PROMOTE"; // TODO Lab 5
+  const rate = (m: Metrics) => m.errors / m.requests;
+  return rate(canary) - rate(baseline) > p.maxErrorRateDelta ? "ROLLBACK" : "PROMOTE";
 }

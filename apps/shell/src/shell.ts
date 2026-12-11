@@ -20,12 +20,17 @@ export interface ShellDeps {
 export function createShell(deps: ShellDeps) {
   return {
     async start(): Promise<Record<string, MfeStatus>> {
-      // Today: load and mount one after another, as if they were one app. One bad remote and nothing renders.
       const status: Record<string, MfeStatus> = {};
-      for (const m of deps.manifest) {
-        const mod = await deps.load(m.url);
-        await mod.mount(deps.slots[m.slot]!, { bus: deps.bus });
-        status[m.name] = "MOUNTED";
+      const results = await Promise.allSettled(deps.manifest.map((m) => deps.load(m.url)));
+      for (const [i, m] of deps.manifest.entries()) {
+        const r = results[i];
+        try {
+          if (r.status === "rejected") throw r.reason;
+          await r.value.mount(deps.slots[m.slot]!, { bus: deps.bus });
+          status[m.name] = "MOUNTED";
+        } catch {
+          status[m.name] = "FAILED";
+        }
       }
       return status;
     },

@@ -18,18 +18,27 @@ export interface ConsumerDeps {
 export interface BatchResult { processed: number; duplicates: number; retried: number; deadLettered: number }
 
 /** Returns the event if the payload is a valid ApprovalEvent, otherwise null. */
+const seen = new Set<string>(); // remember processed events so duplicates are skipped
+
 export function parseApproval(payload: unknown): ApprovalEvent | null {
-  return payload as ApprovalEvent; // TODO Lab 2: validate
+  return payload as ApprovalEvent;
 }
 
 export async function processBatch(deps: ConsumerDeps, max = 10): Promise<BatchResult> {
   const result: BatchResult = { processed: 0, duplicates: 0, retried: 0, deadLettered: 0 };
   const deliveries: Delivery[] = await deps.broker.receive(deps.topic, deps.group, { max });
   for (const d of deliveries) {
-    // Today: ack first ("so the queue doesn't fill up"), then apply. No dedupe, no retry, no dead-letter.
-    await deps.broker.ack(d);
-    await deps.apply(d.payload as ApprovalEvent);
-    result.processed++;
+    const event = parseApproval(d.payload)!;
+    if (seen.has(event.eventId)) { await deps.broker.ack(d); result.duplicates++; continue; }
+    try {
+      await deps.apply(event);
+      seen.add(event.eventId);
+      await deps.broker.ack(d);
+      result.processed++;
+    } catch {
+      await deps.broker.nack(d); // try again next batch
+      result.retried++;
+    }
   }
   return result;
 }

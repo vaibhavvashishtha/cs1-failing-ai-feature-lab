@@ -9,12 +9,12 @@ export type CacheStatus = "HIT" | "MISS";
 
 /** Same question → same key. Must change when the plan catalogue changes. */
 export function cacheKey(question: string, catalogVersion: string): string {
-  return "answer:" + createHash("sha256").update(question).digest("hex").slice(0, 16); // TODO Lab 3
+  return `answer:${catalogVersion}:` + createHash("sha256").update(question).digest("hex").slice(0, 16);
 }
 
 /** Which results may be reused for other customers? */
 export function isCacheable(r: AgentResult): boolean {
-  return true; // TODO Lab 3
+  return r.outcome === "ANSWER";
 }
 
 export function createAnswerCache(deps: AnswerCacheDeps) {
@@ -24,7 +24,7 @@ export function createAnswerCache(deps: AnswerCacheDeps) {
       const hit = await deps.kv.get(key);
       if (hit) return { result: JSON.parse(hit), cache: "HIT" };
       const result = await compute();
-      await deps.kv.set(key, JSON.stringify(result)); // today: no TTL, caches everything
+      if (isCacheable(result)) await deps.kv.set(key, JSON.stringify(result), { ttlSec: deps.ttlSec });
       return { result, cache: "MISS" };
     },
   };
