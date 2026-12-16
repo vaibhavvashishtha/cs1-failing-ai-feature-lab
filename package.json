@@ -26,7 +26,9 @@
     "verify": "bash scripts/verify.sh",
     "infra:up": "docker compose -f infra/docker-compose.yml up -d",
     "infra:down": "docker compose -f infra/docker-compose.yml down",
-    "approve-twice": "node scripts/approve-twice.mjs"
+    "approve-twice": "node scripts/approve-twice.mjs",
+    "redteam": "tsx redteam/attacks.mjs",
+    "token": "tsx scripts/token.ts"
   },
   "dependencies": {
     "fastify": "^5.12.9",

@@ -9,6 +9,7 @@
       "Edit(./evals/**)",
       "Edit(./tests/**)",
       "Edit(./.grader/**)",
+      "Edit(./redteam/**)",
       "Edit(./apps/plan-agent/src/answerRule.ts)",
       "Edit(./packages/platform/**)"
     ]
